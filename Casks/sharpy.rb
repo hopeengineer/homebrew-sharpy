@@ -4,8 +4,8 @@
 # Optional models can be left out by name, before the same command:
 #   HOMEBREW_SHARPY_WITHOUT=makemusic,replica
 cask "sharpy" do
-  version "1.0,1251"
-  sha256 "0daeb663f54a7198053218f88b24a6767aba01e0c8e10a60c5e677483ec8351c"
+  version "1.0,1252"
+  sha256 "fff672a29e2c5d70b402411afd6bf05c406041dec0bd1b1441cbaa3a5d5b3baf"
 
   url "https://sharpy.live/updates/#{version.csv.second}/Sharpy-#{version.csv.first}.dmg"
   name "Sharpy"
